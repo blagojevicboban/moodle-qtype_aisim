@@ -11,6 +11,8 @@ Developed as part of the Erasmus+ **AI for VET** project (*AI for Vocational Edu
 
 > Status: **v1.0.0 (Stable)**.
 
+![AISim — Interactive AI & Machine Learning Simulations in Moodle](docs/screenshots/hero.gif)
+
 ---
 
 ## ✨ Features
