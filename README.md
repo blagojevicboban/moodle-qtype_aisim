@@ -15,6 +15,18 @@ Developed as part of the Erasmus+ **AI for VET** project (*AI for Vocational Edu
 
 ---
 
+## 📸 Screenshots
+
+| Confusion Matrix & Live ROC Curve | Polynomial Regression & Overfitting |
+|---|---|
+| ![Confusion Matrix & ROC](docs/screenshots/02-confusion-matrix-roc.png) | ![Polynomial Regression](docs/screenshots/03-polynomial-regression.png) |
+
+| Neural Network (XOR Boundary) | Q-Learning Grid Agent |
+|---|---|
+| ![Neural Network XOR](docs/screenshots/05-neural-network-xor.png) | ![Q-Learning Maze](docs/screenshots/06-qlearning-maze.png) |
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
